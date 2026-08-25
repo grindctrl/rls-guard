@@ -1,0 +1,24 @@
+name: Bug report
+description: Something broke or behaves unexpectedly
+labels:
+  - bug
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the smallest code snippet + policy SQL that reproduces it.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: rls-guard, node, postgres (docker image tag), supabase CLI if used
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      render: shell

@@ -8,6 +8,24 @@ language sql stable as $$
   select (nullif(current_setting('request.jwt.claims', true), '')::json ->> 'sub')::uuid
 $$;
 
+-- Vanilla Postgres (CI service container) lacks Supabase's default roles.
+-- Create them idempotently so fixtures load on both plain PG and `supabase start`.
+do $$
+begin
+  if not exists (select 1 from pg_roles where rolname = 'anon') then
+    create role anon nologin;
+  end if;
+  if not exists (select 1 from pg_roles where rolname = 'authenticated') then
+    create role authenticated nologin;
+  end if;
+  if not exists (select 1 from pg_roles where rolname = 'service_role') then
+    create role service_role nologin;
+  end if;
+end
+$$;
+
+alter role service_role bypassrls;
+
 drop table if exists documents;
 create table documents (
   id uuid primary key default gen_random_uuid(),
@@ -33,7 +51,7 @@ create policy doc_delete_own on documents
   for delete to authenticated
   using (owner_id = auth.uid());
 
-grant select, insert, update, delete on documents to anon, authenticated;
+grant select, insert, update, delete on documents to anon, authenticated, service_role;
 
 insert into documents (id, owner_id, title, is_public) values
   ('00000000-0000-4000-8000-000000000001', '11111111-1111-1111-1111-111111111111', 'u1-private', false),

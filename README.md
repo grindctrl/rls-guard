@@ -88,7 +88,7 @@ Mutations resolve `{ rowCount }`; denials throw the native Postgres error (asser
 
 ## Contributing
 
-PRs welcome — start with [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [`good first issue`](https://github.com/YOUR_ORG/rls-guard/issues?q=is%3Aissue+label%3A%22good+first+issue%22) label. CI runs the full matrix against Postgres 16 on every PR.
+PRs welcome — start with [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [`good first issue`](https://github.com/mhhmod/rls-guard/issues?q=is%3Aissue+label%3A%22good+first+issue%22) label. CI runs the full matrix against Postgres 16 on every PR.
 
 ## License
 

@@ -3,6 +3,20 @@
   "version": "0.0.0",
   "description": "Test your Supabase / Postgres Row-Level Security policies as real users — inside transactions that always roll back.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhhmod/rls-guard.git"
+  },
+  "homepage": "https://github.com/mhhmod/rls-guard#readme",
+  "bugs": "https://github.com/mhhmod/rls-guard/issues",
+  "keywords": [
+    "supabase",
+    "postgres",
+    "rls",
+    "row-level-security",
+    "testing",
+    "database"
+  ],
   "type": "module",
   "engines": {
     "node": ">=18"

@@ -5,10 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mhhmod/rls-guard.git"
+    "url": "git+https://github.com/grindctrl/rls-guard.git"
   },
-  "homepage": "https://github.com/mhhmod/rls-guard#readme",
-  "bugs": "https://github.com/mhhmod/rls-guard/issues",
+  "homepage": "https://github.com/grindctrl/rls-guard#readme",
+  "bugs": "https://github.com/grindctrl/rls-guard/issues",
   "keywords": [
     "supabase",
     "postgres",

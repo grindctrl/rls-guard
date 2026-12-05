@@ -1,4 +1,5 @@
 # rls-guard
+[![CI](https://github.com/grindctrl/rls-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/grindctrl/rls-guard/actions/workflows/ci.yml)
 
 **Test your Supabase / Postgres Row-Level Security policies as real users — in transactions that always roll back.**
 

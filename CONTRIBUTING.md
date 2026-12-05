@@ -1,6 +1,6 @@
 # Contributing to rls-guard
 
-Thanks for helping make RLS testing boring — in the good way.
+Thanks for helping make RLS testing boring, in the good way.
 
 ## Setup
 
@@ -24,7 +24,7 @@ No Docker? Unit tests run regardless; integration suites auto-skip when no DB an
 
 ## Good first issues
 
-Issues labeled `good first issue` are scoped, tested patterns to follow — docs recipes, small features, translations. Pick one and comment before starting so work isn't duplicated.
+Issues labeled `good first issue` are scoped, tested patterns to follow: docs recipes, small features, translations. Pick one and comment before starting so work isn't duplicated.
 
 ## Releases
 

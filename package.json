@@ -1,7 +1,7 @@
 {
-  "name": "rls-guard",
+  "name": "@grindctrl/rls-guard",
   "version": "0.0.0",
-  "description": "Test your Supabase / Postgres Row-Level Security policies as real users — inside transactions that always roll back.",
+  "description": "Test your Supabase / Postgres Row-Level Security policies as real users, inside transactions that always roll back.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -34,6 +34,9 @@
   "files": [
     "dist"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
     "test": "vitest run",
@@ -42,7 +45,8 @@
     "changeset": "changeset",
     "version": "changeset version",
     "release": "npm run build && changeset publish",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "prepare": "npm run build"
   },
   "dependencies": {
     "pg": "^8.13.0"

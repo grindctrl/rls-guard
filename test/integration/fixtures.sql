@@ -58,3 +58,6 @@ insert into documents (id, owner_id, title, is_public) values
   ('00000000-0000-4000-8000-000000000002', '11111111-1111-1111-1111-111111111111', 'u1-public',  true),
   ('00000000-0000-4000-8000-000000000003', '22222222-2222-2222-2222-222222222222', 'u2-public',  true),
   ('00000000-0000-4000-8000-000000000004', '22222222-2222-2222-2222-222222222222', 'u2-private', false);
+-- Supabase grants these by default; direct calls like `select auth.uid()` need them.
+grant usage on schema auth to anon, authenticated, service_role;
+grant execute on function auth.uid() to anon, authenticated, service_role;
